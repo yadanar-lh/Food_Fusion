@@ -1,0 +1,79 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+
+body{
+      font-family: "Lexend", sans-serif;
+}
+
+.body-text {
+    font-size: 12px;
+}
+
+.subheading {
+    font-size: 19px;
+}
+
+.heading {
+    font-size: 31px;
+}
+
+.text-green { color:#497B31 ;}
+
+.bg-gray { background: #F0EFEB}
+.bg-orange { background: #F9A513 ;}
+.bg-green {background: #497B31;}
+
+/* Navbar Link Styling */
+.navbar-nav .nav-link {
+  position: relative;
+  transition: all 0.3s ease;
+  color: inherit; /* Keeps original text color */
+}
+
+/* Hover Effect: White Text + Underline + Zoom */
+.navbar-nav .nav-link:hover {
+  color: white !important; /* Force white text on hover */
+  transform: scale(1.05); /* Slight zoom-out */
+}
+
+/* Underline Animation */
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: white; /* White underline */
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%; /* Full-width underline on hover */
+}
+
+/* Dropdown Items (optional) */
+.navbar-nav .dropdown-item:hover {
+  color: white !important;
+  transform: scale(1.03);
+}
+
+.mission-card {
+  background: rgba(14, 12, 12, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  width: 700px;           /* narrower width */
+  height: 300px;          /* taller height */
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+
